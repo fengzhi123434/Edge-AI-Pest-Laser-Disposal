@@ -1,0 +1,6 @@
+# 标定脚本零依赖，纯 Python 标准库即可运行：
+#   python calibrate.py --demo
+#
+# 只有接真实硬件时才需要：
+# opencv-python>=4.8
+# pyserial>=3.5
